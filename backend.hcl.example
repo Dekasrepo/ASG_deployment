@@ -1,0 +1,8 @@
+# Copy this file to backend.hcl and replace the bucket placeholder.
+# The S3 bucket must already exist and should have versioning enabled,
+# encryption enabled, and public access blocked.
+bucket       = "REPLACE_WITH_EXISTING_STATE_BUCKET"
+key          = "asg-deployment/terraform.tfstate"
+region       = "eu-west-3"
+encrypt      = true
+use_lockfile = true
